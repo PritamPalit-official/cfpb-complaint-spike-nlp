@@ -1,0 +1,370 @@
+{
+  "data_source": "synthetic_deterministic_seed_42",
+  "dataset": {
+    "total_complaints": 50000,
+    "n_weeks": 26,
+    "overall_dispute_rate_pct": 36.47,
+    "overall_timely_rate_pct": 82.31,
+    "products": [
+      {
+        "product": "Credit card",
+        "complaints": 15606,
+        "dispute_rate_pct": 33.22,
+        "timely_rate_pct": 82.62,
+        "avg_risk_score": 0.3304
+      },
+      {
+        "product": "Checking or savings",
+        "complaints": 12880,
+        "dispute_rate_pct": 33.8,
+        "timely_rate_pct": 81.89,
+        "avg_risk_score": 0.3341
+      },
+      {
+        "product": "Digital lending / BNPL",
+        "complaints": 12087,
+        "dispute_rate_pct": 39.8,
+        "timely_rate_pct": 82.74,
+        "avg_risk_score": 0.3917
+      },
+      {
+        "product": "UPI / Money transfer",
+        "complaints": 9427,
+        "dispute_rate_pct": 41.21,
+        "timely_rate_pct": 81.81,
+        "avg_risk_score": 0.4037
+      }
+    ]
+  },
+  "pii_audit": {
+    "total_checked": 50000,
+    "empty_narratives": 0,
+    "raw_ssn_leaks": 0,
+    "raw_card16_leaks": 0,
+    "raw_email_leaks": 0,
+    "raw_phone_leaks": 0
+  },
+  "surge_detection": {
+    "z_threshold": 2.5,
+    "total_ngrams_tracked": 1200,
+    "flagged_surge_ngrams": 394,
+    "top_surge_phrases": [
+      {
+        "ngram": "double billing",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 247.898,
+        "recent_peak_z": 247.898,
+        "baseline_rate_per_1k": 3.94,
+        "peak_rate_per_1k": 313.81,
+        "max_wow_rate_jump": 160.77,
+        "peak_week_mentions": 702,
+        "recent_window_mentions": 3314,
+        "total_mentions": 3430,
+        "peak_tfidf_velocity": 37.31
+      },
+      {
+        "ngram": "duplicate debit",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 247.898,
+        "recent_peak_z": 247.898,
+        "baseline_rate_per_1k": 3.94,
+        "peak_rate_per_1k": 313.81,
+        "max_wow_rate_jump": 160.77,
+        "peak_week_mentions": 702,
+        "recent_window_mentions": 3314,
+        "total_mentions": 3430,
+        "peak_tfidf_velocity": 37.31
+      },
+      {
+        "ngram": "delayed refund",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 18.0,
+        "peak_week": 18,
+        "peak_z_score": 121.957,
+        "recent_peak_z": 121.957,
+        "baseline_rate_per_1k": 6.05,
+        "peak_rate_per_1k": 209.66,
+        "max_wow_rate_jump": 204.28,
+        "peak_week_mentions": 447,
+        "recent_window_mentions": 2827,
+        "total_mentions": 3005,
+        "peak_tfidf_velocity": 25.21
+      },
+      {
+        "ngram": "refund sla",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 18.0,
+        "peak_week": 18,
+        "peak_z_score": 121.957,
+        "recent_peak_z": 121.957,
+        "baseline_rate_per_1k": 6.05,
+        "peak_rate_per_1k": 209.66,
+        "max_wow_rate_jump": 204.28,
+        "peak_week_mentions": 447,
+        "recent_window_mentions": 2827,
+        "total_mentions": 3005,
+        "peak_tfidf_velocity": 25.21
+      },
+      {
+        "ngram": "refund sla outage",
+        "ngram_order": 3,
+        "is_surge": true,
+        "first_flag_week": 18.0,
+        "peak_week": 18,
+        "peak_z_score": 121.957,
+        "recent_peak_z": 121.957,
+        "baseline_rate_per_1k": 6.05,
+        "peak_rate_per_1k": 209.66,
+        "max_wow_rate_jump": 204.28,
+        "peak_week_mentions": 447,
+        "recent_window_mentions": 2827,
+        "total_mentions": 3005,
+        "peak_tfidf_velocity": 25.21
+      },
+      {
+        "ngram": "sla outage",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 18.0,
+        "peak_week": 18,
+        "peak_z_score": 121.957,
+        "recent_peak_z": 121.957,
+        "baseline_rate_per_1k": 6.05,
+        "peak_rate_per_1k": 209.66,
+        "max_wow_rate_jump": 204.28,
+        "peak_week_mentions": 447,
+        "recent_window_mentions": 2827,
+        "total_mentions": 3005,
+        "peak_tfidf_velocity": 25.21
+      },
+      {
+        "ngram": "charged twice",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 114.566,
+        "recent_peak_z": 114.566,
+        "baseline_rate_per_1k": 2.08,
+        "peak_rate_per_1k": 145.28,
+        "max_wow_rate_jump": 75.77,
+        "peak_week_mentions": 325,
+        "recent_window_mentions": 1639,
+        "total_mentions": 1700,
+        "peak_tfidf_velocity": 20.48
+      },
+      {
+        "ngram": "account support",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 73.271,
+        "recent_peak_z": 73.271,
+        "baseline_rate_per_1k": 0.95,
+        "peak_rate_per_1k": 92.53,
+        "max_wow_rate_jump": 42.69,
+        "peak_week_mentions": 207,
+        "recent_window_mentions": 817,
+        "total_mentions": 845,
+        "peak_tfidf_velocity": 14.88
+      },
+      {
+        "ngram": "account support confirmed",
+        "ngram_order": 3,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 73.271,
+        "recent_peak_z": 73.271,
+        "baseline_rate_per_1k": 0.95,
+        "peak_rate_per_1k": 92.53,
+        "max_wow_rate_jump": 42.69,
+        "peak_week_mentions": 207,
+        "recent_window_mentions": 817,
+        "total_mentions": 845,
+        "peak_tfidf_velocity": 14.88
+      },
+      {
+        "ngram": "autopay triggered",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 73.271,
+        "recent_peak_z": 73.271,
+        "baseline_rate_per_1k": 0.95,
+        "peak_rate_per_1k": 92.53,
+        "max_wow_rate_jump": 42.69,
+        "peak_week_mentions": 207,
+        "recent_window_mentions": 817,
+        "total_mentions": 845,
+        "peak_tfidf_velocity": 14.88
+      },
+      {
+        "ngram": "autopay triggered double",
+        "ngram_order": 3,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 73.271,
+        "recent_peak_z": 73.271,
+        "baseline_rate_per_1k": 0.95,
+        "peak_rate_per_1k": 92.53,
+        "max_wow_rate_jump": 42.69,
+        "peak_week_mentions": 207,
+        "recent_window_mentions": 817,
+        "total_mentions": 845,
+        "peak_tfidf_velocity": 14.88
+      },
+      {
+        "ngram": "batch job",
+        "ngram_order": 2,
+        "is_surge": true,
+        "first_flag_week": 21.0,
+        "peak_week": 26,
+        "peak_z_score": 73.271,
+        "recent_peak_z": 73.271,
+        "baseline_rate_per_1k": 0.95,
+        "peak_rate_per_1k": 92.53,
+        "max_wow_rate_jump": 42.69,
+        "peak_week_mentions": 207,
+        "recent_window_mentions": 817,
+        "total_mentions": 845,
+        "peak_tfidf_velocity": 14.88
+      }
+    ]
+  },
+  "escalation_model": {
+    "split_mode": "chronological_weeks_1_20_vs_21_26",
+    "train_rows": 35620,
+    "test_rows": 14380,
+    "test_dispute_rate": 0.4798,
+    "roc_auc": 0.838,
+    "pr_auc": 0.823,
+    "pr_lift_over_base": 1.72,
+    "brier_score": 0.161,
+    "f1_at_0_5": 0.7521,
+    "critical_queue_count": 4534,
+    "high_or_critical_count": 11679,
+    "top_high_risk_keywords": [
+      {
+        "feature": "refund",
+        "source": "nlp",
+        "coefficient": 1.3005338200364358,
+        "odds_ratio": 3.671255934601506
+      },
+      {
+        "feature": "duplicate",
+        "source": "nlp",
+        "coefficient": 1.0580702155536106,
+        "odds_ratio": 2.8808062864917368
+      },
+      {
+        "feature": "settlement automated",
+        "source": "nlp",
+        "coefficient": 0.9630584050901391,
+        "odds_ratio": 2.6196963263710424
+      },
+      {
+        "feature": "duplicate debit",
+        "source": "nlp",
+        "coefficient": 0.8900548533670479,
+        "odds_ratio": 2.435263230014034
+      },
+      {
+        "feature": "double billing",
+        "source": "nlp",
+        "coefficient": 0.8900548533670479,
+        "odds_ratio": 2.435263230014034
+      },
+      {
+        "feature": "double",
+        "source": "nlp",
+        "coefficient": 0.8900548533670479,
+        "odds_ratio": 2.435263230014034
+      },
+      {
+        "feature": "credits automated",
+        "source": "nlp",
+        "coefficient": 0.8125349062647771,
+        "odds_ratio": 2.253613451068098
+      },
+      {
+        "feature": "sla",
+        "source": "nlp",
+        "coefficient": 0.7487519608019775,
+        "odds_ratio": 2.1143595656456124
+      },
+      {
+        "feature": "weeks statement",
+        "source": "nlp",
+        "coefficient": 0.747391960589417,
+        "odds_ratio": 2.1114859906611136
+      },
+      {
+        "feature": "explanation case",
+        "source": "nlp",
+        "coefficient": 0.736077378584867,
+        "odds_ratio": 2.0877300569336623
+      }
+    ],
+    "top_mitigating_keywords": [
+      {
+        "feature": "override statement",
+        "source": "nlp",
+        "coefficient": -1.0852133215891164,
+        "odds_ratio": 0.3378297118365303
+      },
+      {
+        "feature": "disclosures case",
+        "source": "nlp",
+        "coefficient": -1.0316749851065428,
+        "odds_ratio": 0.3564094797526862
+      },
+      {
+        "feature": "waived statement",
+        "source": "nlp",
+        "coefficient": -0.878363785977057,
+        "odds_ratio": 0.4154621408287438
+      },
+      {
+        "feature": "follow automated",
+        "source": "nlp",
+        "coefficient": -0.6543281688764413,
+        "odds_ratio": 0.519791157184757
+      },
+      {
+        "feature": "ago automated",
+        "source": "nlp",
+        "coefficient": -0.6496516818283846,
+        "odds_ratio": 0.5222276464638994
+      },
+      {
+        "feature": "screenshot automated",
+        "source": "nlp",
+        "coefficient": -0.633498648038378,
+        "odds_ratio": 0.5307317055540822
+      }
+    ]
+  },
+  "warehouse": {
+    "complaints_scored_rows": 50000,
+    "triage_queue_rows": 11679,
+    "active_surge_phrases": 394,
+    "weekly_pulse_cohorts": 26
+  },
+  "charts": {
+    "weekly_volume_and_surge": "C:\\Users\\prita\\.gemini\\antigravity\\scratch\\cfpb-complaint-spike-nlp\\images\\weekly_volume_and_surge.png",
+    "ngram_velocity_heatmap": "C:\\Users\\prita\\.gemini\\antigravity\\scratch\\cfpb-complaint-spike-nlp\\images\\ngram_velocity_heatmap.png",
+    "dispute_escalation_roc_pr": "C:\\Users\\prita\\.gemini\\antigravity\\scratch\\cfpb-complaint-spike-nlp\\images\\dispute_escalation_roc_pr.png"
+  }
+}
