@@ -1,5 +1,7 @@
 # CFPB Consumer Complaint Spike Detection & Escalation NLP Pipeline (`cfpb-complaint-spike-nlp`)
 
+**Live Streamlit App:** [https://pritampalit-official-cfpb-complaint-spike-nlp-app-vzjutr.streamlit.app/](https://pritampalit-official-cfpb-complaint-spike-nlp-app-vzjutr.streamlit.app/)
+
 An end-to-end NLP surge detection, PII sanitization, and dispute-escalation triage pipeline built for retail banking, credit cards, digital lending / BNPL, and real-time payment rails (`UPI / Money transfer`).
 
 ## Architecture
